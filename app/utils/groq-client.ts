@@ -2,14 +2,10 @@ import { BillImportOutput } from '../lib/types';
 
 const categories = [
   'Utilities', 
-  'Rent/Mortgage', 
-  'Insurance', 
+  'Housing', 
   'Subscriptions', 
-  'Loans', 
-  'Credit Cards', 
-  'Medical', 
+  'Groceries', 
   'Transportation', 
-  'Entertainment', 
   'Other'
 ];
 
